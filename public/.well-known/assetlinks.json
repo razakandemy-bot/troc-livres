@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "app.troclivres.twa",
+      "sha256_cert_fingerprints": [
+        "18:A8:AC:C4:7D:84:42:04:B5:0B:C2:AD:FA:51:AD:19:93:D5:65:D0:4A:5F:DD:A7:93:6F:35:BA:52:8B:B6:90"
+      ]
+    }
+  }
+]
